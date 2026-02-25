@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ankaaastore - Top Up Game Murah</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+header {
+    background: linear-gradient(90deg, #000428, #004e92);
+    padding: 20px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    box-shadow: 0 0 25px #00aaff;
+}
+.container {
+    padding: 20px;
+}
+.card {
+    background: #141414;
+    border: 1px solid #00aaff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,170,255,0.4);
+}
+select, input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: none;
+}
+button {
+    background: #00aaff;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background: #0088cc;
+}
+.footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.7;
+}
+</style>
+</head>
+<body>
+
+<header>ANKAAASTORE 💎 DISKON 20% OPENING</header>
+
+<div class="container">
+
+<div class="card">
+<h3>Pilih Game</h3>
+<select id="game">
+<option>Mobile Legends</option>
+<option>Free Fire</option>
+<option>PUBG Mobile</option>
+<option>Roblox</option>
+<option>Valorant</option>
+</select>
+
+<h3>Pilih Nominal</h3>
+<select id="nominal">
+<option>86 Diamonds - Rp15.000</option>
+<option>172 Diamonds - Rp30.000</option>
+<option>257 Diamonds - Rp50.000</option>
+</select>
+
+<h3>ID Game</h3>
+<input type="text" id="idgame" placeholder="Masukkan ID Game">
+
+<button onclick="checkout()">Checkout</button>
+</div>
+
+<div class="card">
+<h3>Pembayaran Transfer</h3>
+<p><b>Bank:</b> SeaBank</p>
+<p><b>Atas Nama:</b> Sutiani</p>
+<p><b>No Rek:</b> 901061301675</p>
+<p>Transfer sesuai nominal lalu klik checkout.</p>
+</div>
+
+</div>
+
+<div class="footer">
+WhatsApp: 085840146196 / 085138537041
+</div>
+
+<script>
+function checkout() {
+    var game = document.getElementById("game").value;
+    var nominal = document.getElementById("nominal").value;
+    var idgame = document.getElementById("idgame").value;
+
+    if(idgame === "") {
+        alert("Masukkan ID Game dulu!");
+        return;
+    }
+
+    var pesan = "Halo Admin Ankaaastore%0A" +
+                "Saya mau order:%0A" +
+                "Game: " + game + "%0A" +
+                "Nominal: " + nominal + "%0A" +
+                "ID Game: " + idgame + "%0A" +
+                "Saya sudah transfer ke SeaBank (Sutiani - 901061301675)%0A" +
+                "Mohon diproses 🙏";
+
+    window.open("https://wa.me/6285840146196?text=" + pesan, "_blank");
+}
+</script>
+
+</body>
+</html>
